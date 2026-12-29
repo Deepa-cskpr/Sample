@@ -2,8 +2,19 @@
   "appId": "com.healthchecker.app",
   "appName": "Health Checker",
   "webDir": "dist",
-  "bundledWebRuntime": false,
   "server": {
     "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#0284c7",
+    "allowMixedContent": false
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 1800,
+      "launchAutoHide": true,
+      "backgroundColor": "#0284c7",
+      "showSpinner": false
+    }
   }
 }

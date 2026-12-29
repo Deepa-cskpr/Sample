@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Health Checker</string>
+    <string name="title_activity_main">Health Checker</string>
+    <string name="package_name">com.healthchecker.app</string>
+    <string name="custom_url_scheme">com.healthchecker.app</string>
+</resources>
