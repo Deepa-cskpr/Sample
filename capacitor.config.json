@@ -1,0 +1,9 @@
+{
+  "appId": "com.healthchecker.app",
+  "appName": "Health Checker",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  }
+}

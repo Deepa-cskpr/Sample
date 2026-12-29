@@ -17,3 +17,23 @@
 # OS noise
 .DS_Store
 Thumbs.db
+# Node.js dependencies
+node_modules/
+
+# Vite build output
+dist/
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.production.local
+
+# NPM logs
+npm-debug.log*
+
+# Coverage
+coverage/
+
+# Temporary files
+*.log
